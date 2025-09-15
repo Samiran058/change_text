@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div>
+        <button id="btn1">Change The Text</button>
+        <p id="para">Hi,How Are you</p>
+    </div>
+    <script>
+        function change_the_text() {
+            const hold = document.getElementById("para")
+            const new_create = document.createElement('p')
+            new_create.textContent = "Hello,I Am Ok"
+            hold.replaceWith(new_create)
+            // hold.textContent="Hello,I Am Ok"
+        }
+        document.getElementById('btn1').addEventListener('click', change_the_text)
+    </script>
+
+</body>
+
+</html>
